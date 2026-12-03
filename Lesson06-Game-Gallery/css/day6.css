@@ -21,7 +21,7 @@
 
 /* STEP 1 ▸ Make .gallery a grid: display: grid, and a gap of 16px or more
    between the tiles. */
-.gallery a {
+.gallery {
    display: grid;
    gap: 16px;
 }
@@ -44,8 +44,8 @@
 }
 /* STEP 5 ▸ Make each .tile a card: a background-color, a border-radius of 8px
    or more, overflow: hidden so the picture's corners are cut too, and a box-shadow. */
-.tile a {
-   background-color: var(--light);
+.tile {
+   background-color: #fff;
    border-radius: 8px;
    overflow: hidden;
    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);

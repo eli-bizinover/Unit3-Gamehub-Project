@@ -33,7 +33,10 @@
    border-radius: 8px;
 }
 .split-media img {
-   transition: transform 1.06s;
+   transition: transform 0.3s;
+}
+.split-media:hover img {
+   transform: scale(1.06);
 }
 /* STEP 6 ▸ The Join us button cannot be seen on the light section: its border and
    text are white. In .split .btn-secondary, set border-color and color to a dark
