@@ -1,0 +1,72 @@
+/* Tournament Night: write all your CSS below. */
+:root {
+    --accent: #ffb347;
+    --dark: #1f2933;
+    --darktext: #1e3a8a;
+}
+body {
+    margin:0;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: var(--dark);
+    color: var(--darktext)
+}
+
+.top, main {
+max-width: 960px;
+margin: 0 auto;
+padding: 0 24px;
+}
+
+.tabs {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.tabs a {
+    color: white;
+}
+
+.tabs > a {
+  background: var(--accent);
+  color: var(--ink);
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.match {
+    border: 1px solid var(--dark);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.tag {
+  color: var(--accent);
+}
+
+.bracket {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.final {
+grid-column: span 2;
+}
+
+.match {
+   transition: transform 0.2s ease;
+
+}
+
+.match:hover {
+  transform: translateY(-6px);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
